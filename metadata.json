@@ -1,0 +1,6 @@
+{
+  "name": "스카이 스트라이커",
+  "description": "궤도 상공을 지키는 종스크롤 아케이드 슈팅 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
